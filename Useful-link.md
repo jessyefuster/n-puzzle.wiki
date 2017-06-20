@@ -5,3 +5,5 @@
 **Program N_Puzzle:** http://www.learntosolveit.com/python/algorithm_npuzzle.html
 
 **Pathfinding pseudo-code:** http://web.mit.edu/eranki/www/tutorials/search/
+
+**A* implementation:** http://heyes-jones.com/astar.php
