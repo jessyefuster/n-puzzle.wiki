@@ -3,3 +3,5 @@
 **Unit Test documentation:** https://docs.pytest.org/en/latest/
 
 **Program N_Puzzle:** http://www.learntosolveit.com/python/algorithm_npuzzle.html
+
+**Pathfinding pseudo-code:**http://web.mit.edu/eranki/www/tutorials/search/
